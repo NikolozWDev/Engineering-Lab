@@ -1,0 +1,16 @@
+@primary: #2b6cb0;
+@radius: 6px;
+@breakpoint: 768px;
+
+.card {
+  border: 1px solid darken(@primary, 10%);
+  border-radius: @radius;
+  padding: 1rem;
+  transition: box-shadow 0.2s ease;
+
+  &:hover { box-shadow: 0 2px 8px fade(@primary, 30%); }
+
+  @media (max-width: @breakpoint) {
+    padding: 0.5rem;
+  }
+}
