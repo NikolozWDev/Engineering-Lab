@@ -1,3 +1,5 @@
+import math
+
 def diff_lines(old, new):
     old_lines = old.splitlines()
     new_lines = new.splitlines()
